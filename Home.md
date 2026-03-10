@@ -1,1 +1,1 @@
-Welcome to the padislib-wiki wiki!
+Esta Wiki reúne guías prácticas de uso de **PADIS**, orientadas principalmente a docentes. Incluye pasos para preparar ejercicios, configurar GitHub Classroom y construir archivos de checks.
